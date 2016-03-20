@@ -3,6 +3,8 @@ Mark Six
 First of all, some domain models used:
 - `MarkSixNumber`
   - A simple wrapper type of `int` and perform validation when using the `MarkSixNumber.create` function
+  - `MarkSixNumber`s have a valid range of 1 to 49
+  - An F# signature file is used to hide the case constructor `MarkSixNumber`. Callers must use `MarkSixNumber.create` and must explicitly handle the return type `ValidationResult<MarkSixNumber>`, which maybe `Success` or `Error`, depending on the input.
 - `UsersDraw`
   - A six-element tuple containing six `MarkSixNumber`s
 - `DrawResults`
