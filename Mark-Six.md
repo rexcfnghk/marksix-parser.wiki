@@ -23,6 +23,6 @@ The `MarkSix` module exposes the following functions:
 - `val getUsersDrawNumber: (ErrorMessage -> unit) -> (unit -> int) -> UsersDraw`
   - Generator function to allow capturing `UsersDraw` from user's input
   - Pass `ignore` to to the first argument to ignore errors
-- `val checkResults: `(ErrorMessage -> unit) -> DrawResults -> UsersDraw -> ValidationResult<Prize.T>`
+- `val checkResults: (ErrorMessage -> unit) -> DrawResults -> UsersDraw -> ValidationResult<Prize.T>`
   - Function for checking the actual `Prize` won by the user
   - Pass `ignore` to to the first argument to ignore errors
