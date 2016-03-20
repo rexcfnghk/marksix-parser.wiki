@@ -1,6 +1,16 @@
 Validation
 ===
-This project makes use of a monad similar to Haskell's `Either` monad to perform validation. It is sufficiently generic to be reused in other libraries. The `ValidationResult` module contains the following functions:
+This project makes use of a monad similar to Haskell's `Either` monad to perform validation. It is sufficiently generic to be reused in other libraries. The `ValidationResult` type is defined as
+
+```fsharp
+type ErrorMessage = ErrorMessage of string
+
+type ValidationResult<'a> = 
+    | Success of 'a
+    | Error of ErrorMessage
+```
+
+The `ValidationResult` module contains the following functions:
 
 - `val success: 'a -> ValidationResult<'a>`
 - `val error: 'a -> ValidationResult<'a>`
