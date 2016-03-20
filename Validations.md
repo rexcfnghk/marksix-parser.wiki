@@ -16,7 +16,7 @@ It also contains a few infix operators for ease of use:
 
 - `<!>` (`map`)
 - `>>=` (`bind`)
-- `>>=` (Kleisli composition)
+- `>=>` (Kleisli composition)
 - `<*>` (`apply`)
 
 Most of their concepts take inspiration from [FSharpForFunAndProfit](https://fsharpforfunandprofit.com/series/map-and-bind-and-apply-oh-my.html)
